@@ -136,7 +136,7 @@ Then enable *Mitsuba Blender* in the extensions preferences. With no bundled
 wheels in the source tree, Mitsuba must be available in Blender's Python:
 
 ```bash
-/path/to/blender/4.2/python/bin/python3.11 -m pip install mitsuba==3.9.0
+/path/to/blender/4.2/python/bin/python3.11 -m pip install mitsuba==3.10.0
 ```
 ### Standalone plugin installation
 

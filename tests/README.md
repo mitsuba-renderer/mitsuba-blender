@@ -15,7 +15,7 @@ that launches Blender, runs pytest in it, and propagates the result.
 - Blender's bundled Python must have `mitsuba` and `pytest` installed:
 
   ```sh
-  /path/to/blender-4.2.22-linux-x64/4.2/python/bin/python3.11 -m pip install mitsuba==3.9.0 pytest
+  /path/to/blender-4.2.22-linux-x64/4.2/python/bin/python3.11 -m pip install mitsuba==3.10.0 pytest
   ```
 
 - To run the suite against a local Mitsuba build instead of the wheel, point
