@@ -16,7 +16,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-MITSUBA_VERSION = '3.9.0'
+MITSUBA_VERSION = '3.10.0'
 
 # Blender bundles Python 3.11 up to release 5.0 and Python 3.13 from 5.1
 # on. Wheels for both are listed in the manifest; at install time Blender

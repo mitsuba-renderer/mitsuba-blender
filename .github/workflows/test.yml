@@ -61,7 +61,7 @@ jobs:
         echo "Blender Python is $blender_python"
         "$blender_python" -m ensurepip
         "$blender_python" -m pip install --upgrade pip
-        "$blender_python" -m pip install pytest mitsuba==3.9.0
+        "$blender_python" -m pip install pytest mitsuba==3.10.0
 
     - name: Run the test suite
       run: BLENDER="$PWD/blender/blender" python tests/run.py --all
